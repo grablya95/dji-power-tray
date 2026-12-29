@@ -1,0 +1,16 @@
+# Python environment and generated files
+.venv/
+__pycache__/
+*.py[cod]
+
+# Local runtime settings and logs
+settings.json
+app.log
+*.log
+.env
+.env.*
+
+# LDPlayer token extractor is experimental and not part of the published widget
+extract_dji_token_ldplayer.py
+extract_token_ldplayer.bat
+
