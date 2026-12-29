@@ -19,4 +19,4 @@
 
 | Статус станции | Настройки подключения |
 | :---: | :---: |
-| ![Разрядка при нагрузке 420 Вт, осталось 67% заряда](screenshots/status.png) | ![Окно подключения к DJI Cloud](screenshots/settings.png) |
+| ![Разрядка при нагрузке 420 Вт, осталось 67% заряда](screenshots/status.png) | ![Окно подключения к DJI Cloud](screenshots/dji-cloud.png) |
