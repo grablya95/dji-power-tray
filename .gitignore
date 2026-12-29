@@ -2,6 +2,9 @@
 .venv/
 __pycache__/
 *.py[cod]
+dist/
+windows/bin/
+windows/obj/
 
 # Local runtime settings and logs
 settings.json
@@ -13,4 +16,3 @@ app.log
 # LDPlayer token extractor is experimental and not part of the published widget
 extract_dji_token_ldplayer.py
 extract_token_ldplayer.bat
-
